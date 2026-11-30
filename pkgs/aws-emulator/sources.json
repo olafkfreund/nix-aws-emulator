@@ -1,14 +1,14 @@
 {
-  "version": "1.0.583",
+  "version": "1.0.828",
   "signer": "98BCF336A3BE53B734E967C52E5BF49BD940F624",
   "x86_64-linux": {
     "url": "https://downloads.aws.com/aws-emulator/packages/aws-emulator/LTS/latest/aws-emulator_amd64.deb",
-    "hash": "sha256-CU2MZz8Kopxu/FQNfWKTl4cht5uTXxNXrKkKI1gFoxM=",
-    "sigHash": "sha256-MqoBZODsGmgOa/Q67IaBG01JHdxshVHWi+M0HiIJLnY="
+    "hash": "sha256-rbQwna7blppee9Y/GUd/QVGUrCF9t+MOxUm22Pn10U0=",
+    "sigHash": "sha256-mElZC3FKSAuFU3FV4vEA5+/Hd3cdDSlWxJFdmXqZybw="
   },
   "aarch64-linux": {
     "url": "https://downloads.aws.com/aws-emulator/packages/aws-emulator/LTS/latest/aws-emulator_arm64.deb",
-    "hash": "sha256-bOFYzY/CNYMPWCiuqkM7rWAZbiL56OZjsnsXnieAMuQ=",
-    "sigHash": "sha256-wmcenoRKGgNCVGek2Zt59nJMzCwEthapYbcigKoKpzs="
+    "hash": "sha256-EK1UO0UujIm+Fcv/RvIoBdcVsE0yKnYGpcI+Kcjk2Hg=",
+    "sigHash": "sha256-HyV0VoV3DVcVnt8FnxUAPy+w2RTCPdkGbuxCYy43Xog="
   }
 }
